@@ -1,22 +1,3 @@
-# LightShip
+Lightship turns production traces and feedback from domain experts into repeatable evals. Replay the same tasks in a sandbox to check whether a change to a prompt, tool, or model fixes a failure and catch regressions before you deploy.
 
-LightShip helps domain experts monitor and improve production AI agents—without waiting for
-engineering.
-
-We provide governed access to agent traces across the tools teams already use, while ensuring each
-person sees only the customers, agents, teams they are authorized to access.
-
-## What we’re building
-
-- [LightShip](https://github.com/lightshipHQ/lightship) — policy-controlled access to OpenTelemetry
-  traces for humans and AI coding agents.
-
-## Explore
-
-- [Website](https://lightship.sh/)
-- [Documentation](https://lightship.mintlifysite.com/)
-- [GitHub project](https://github.com/lightshipHQ/lightship)
-
-LightShip is open source and currently in early access. We want to help make autonomous work
-trustworthy and governable. If your team operates AI agents in production, tell us what LightShip
-should support next.
+[Send OpenTelemetry traces to Lightship](https://github.com/lightshipHQ/skills/blob/main/skills/otlp-setup/SKILL.md)
